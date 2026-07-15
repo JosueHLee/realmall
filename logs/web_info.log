@@ -1,0 +1,465 @@
+2026-06-19 12:30:35.806 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 14496 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 12:30:35.811 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 12:30:36.597 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 12:30:39.075 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 12:30:39.120 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 12:30:39.125 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 12:30:39.126 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 12:30:39.249 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3342 ms
+2026-06-19 12:30:41.508 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 12:30:43.201 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 12:30:43.574 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 12:30:43.607 [main] INFO  RootStart - Started RootStart in 8.826 seconds (process running for 9.693)
+2026-06-19 12:31:03.799 [http-nio-8081-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 12:31:03.801 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 12:31:03.801 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-06-19 12:31:03.936 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 12:31:04.657 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@348a9709
+2026-06-19 12:31:04.661 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 12:31:29.236 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:31:29.313 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:31:42.147 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:31:42.161 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:31:42.450 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:31:42.462 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:31:46.861 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:31:46.861 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:31:46.875 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:31:46.875 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:32:58.692 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:32:58.692 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:32:58.704 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:32:58.704 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:33:00.146 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:33:00.158 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:33:04.094 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:33:04.105 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:33:05.906 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:33:05.916 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:33:06.558 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:33:06.568 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:33:08.798 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:33:08.806 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:36:04.148 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:36:04.161 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:36:17.474 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:36:17.484 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:36:17.505 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:36:17.512 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:36:18.495 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:36:18.505 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:36:20.246 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:36:20.254 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:36:25.566 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:36:25.574 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:37:20.111 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:37:20.121 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:37:22.349 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:37:22.355 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:37:23.407 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:37:23.415 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:37:25.771 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:37:25.782 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:37:26.613 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:37:26.623 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:37:27.053 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:37:27.062 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:13.141 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:13.153 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:13.267 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:13.275 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:14.706 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:14.706 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:14.713 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:14.713 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:17.451 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:17.451 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:17.458 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:17.458 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:43.303 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:43.309 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:43.421 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:43.430 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:46.448 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:46.457 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:47.848 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:47.855 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:51.447 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:51.455 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:53.336 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:53.343 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:53.419 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:53.419 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 12:41:53.425 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:41:53.425 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 12:47:41.823 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 23556 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 12:47:41.829 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 12:47:42.577 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 12:47:45.225 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 12:47:45.287 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 12:47:45.291 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 12:47:45.293 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 12:47:45.391 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3460 ms
+2026-06-19 12:47:47.554 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 12:47:48.909 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 12:47:49.228 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 12:47:49.257 [main] INFO  RootStart - Started RootStart in 8.547 seconds (process running for 9.418)
+2026-06-19 12:48:14.458 [http-nio-8081-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 12:48:14.458 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 12:48:14.461 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-19 12:48:14.563 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 12:48:15.312 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@76a11fe
+2026-06-19 12:48:15.317 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 12:55:44.775 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 10212 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 12:55:44.781 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 12:55:45.550 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 12:55:48.251 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 12:55:48.315 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 12:55:48.325 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 12:55:48.326 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 12:55:48.433 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3542 ms
+2026-06-19 12:55:50.688 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 12:55:52.007 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 12:55:52.289 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 12:55:52.315 [main] INFO  RootStart - Started RootStart in 8.64 seconds (process running for 9.5)
+2026-06-19 12:56:13.444 [http-nio-8081-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 12:56:13.444 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 12:56:13.445 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-06-19 12:56:13.608 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 12:56:14.393 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1a392d70
+2026-06-19 12:56:14.399 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 12:57:29.689 [http-nio-8081-exec-3] INFO  org.apache.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/brand/list?name=0xe90xa30x9f0xe70x890xa9&pageNum=1&pageSize=10 ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:466)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:270)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2026-06-19 13:02:38.388 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 26580 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 13:02:38.393 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 13:02:39.155 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 13:02:41.631 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 13:02:41.688 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:02:41.699 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 13:02:41.700 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 13:02:41.831 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3339 ms
+2026-06-19 13:02:44.027 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 13:02:45.323 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:02:45.631 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 13:02:45.668 [main] INFO  RootStart - Started RootStart in 8.344 seconds (process running for 9.219)
+2026-06-19 13:02:59.745 [http-nio-8081-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 13:02:59.746 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 13:02:59.748 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-19 13:02:59.882 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 13:03:00.642 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3cc4fac9
+2026-06-19 13:03:00.645 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 13:06:28.775 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 34696 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 13:06:28.781 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 13:06:29.509 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 13:06:32.156 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 13:06:32.218 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:06:32.227 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 13:06:32.227 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 13:06:32.347 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3473 ms
+2026-06-19 13:06:34.668 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 13:06:36.065 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:06:36.326 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 13:06:36.352 [main] INFO  RootStart - Started RootStart in 8.65 seconds (process running for 9.491)
+2026-06-19 13:06:57.078 [http-nio-8081-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 13:06:57.078 [http-nio-8081-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 13:06:57.080 [http-nio-8081-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-19 13:06:57.327 [http-nio-8081-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 13:06:58.085 [http-nio-8081-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@716bc3ad
+2026-06-19 13:06:58.090 [http-nio-8081-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 13:08:30.564 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:08:30.564 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:08:30.564 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:08:30.599 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:08:30.599 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:08:30.599 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:09:53.765 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:09:53.776 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:10:03.105 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:10:03.125 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:10:21.499 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:10:21.512 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:10:21.579 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:10:21.579 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:10:21.589 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:10:21.589 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:12:33.398 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:12:33.398 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:12:33.408 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:12:33.408 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:13:22.537 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:13:22.549 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:13:24.259 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:13:24.269 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:13:26.752 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:13:26.765 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:17:35.995 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 16604 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 13:17:36.000 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 13:17:36.778 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 13:17:39.486 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 13:17:39.529 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:17:39.537 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 13:17:39.538 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 13:17:39.632 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3534 ms
+2026-06-19 13:17:41.750 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 13:17:43.182 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:17:43.500 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 13:17:43.533 [main] INFO  RootStart - Started RootStart in 8.702 seconds (process running for 9.581)
+2026-06-19 13:18:51.614 [http-nio-8081-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 13:18:51.614 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 13:18:51.617 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-06-19 13:18:51.834 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:18:51.834 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:18:51.834 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:18:51.997 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 13:18:52.764 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4639bd2b
+2026-06-19 13:18:52.768 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 13:18:52.905 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:18:52.906 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:18:52.905 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:18:54.511 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:18:54.526 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:20:36.989 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:20:37.002 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:20:37.181 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:20:37.181 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:20:37.191 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:20:37.191 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:20:39.142 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:20:39.154 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:21:13.155 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:21:13.166 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:21:16.079 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:21:16.092 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:21:18.560 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:21:18.570 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:21:38.164 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:21:38.172 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:21:40.112 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:21:40.119 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:21:41.487 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:21:41.493 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:21:48.147 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:21:48.155 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:25:02.839 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 4644 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 13:25:02.844 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 13:25:03.589 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 13:25:06.071 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 13:25:06.129 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:25:06.139 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 13:25:06.140 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 13:25:06.247 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3303 ms
+2026-06-19 13:25:08.434 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 13:25:09.882 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:25:10.169 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 13:25:10.193 [main] INFO  RootStart - Started RootStart in 8.45 seconds (process running for 9.312)
+2026-06-19 13:25:32.675 [http-nio-8081-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 13:25:32.677 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 13:25:32.680 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-06-19 13:25:32.879 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:25:33.018 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 13:25:33.723 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6d191310
+2026-06-19 13:25:33.725 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 13:25:33.821 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:25:35.513 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:25:35.524 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:25:40.011 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:25:40.019 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:26:24.053 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:26:24.062 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:26:31.824 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:26:31.832 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:27:22.008 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:27:22.017 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:27:22.251 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:27:22.260 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:27:24.824 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:27:24.835 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:27:39.351 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:27:39.359 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:28:11.061 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:28:11.069 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:30:39.050 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 15952 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 13:30:39.054 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 13:30:39.735 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 13:30:42.406 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 13:30:42.451 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:30:42.458 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 13:30:42.458 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 13:30:42.539 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3399 ms
+2026-06-19 13:30:45.014 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 13:30:46.640 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:30:46.906 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 13:30:46.932 [main] INFO  RootStart - Started RootStart in 8.976 seconds (process running for 9.827)
+2026-06-19 13:31:08.441 [http-nio-8081-exec-4] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 13:31:08.441 [http-nio-8081-exec-4] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 13:31:08.444 [http-nio-8081-exec-4] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-06-19 13:31:08.711 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:08.711 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:08.811 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:08.811 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:08.919 [http-nio-8081-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 13:31:09.744 [http-nio-8081-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2401685e
+2026-06-19 13:31:09.748 [http-nio-8081-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 13:31:09.890 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:09.890 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:09.890 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:09.890 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:33.098 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:33.107 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:35.946 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:35.955 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:36.334 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:36.343 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:39.199 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:39.209 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:45.611 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:45.624 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:50.184 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:50.184 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:50.195 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:50.211 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:54.300 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:54.308 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:31:57.837 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:31:57.845 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:32:06.548 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:06.561 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:10.385 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:10.393 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:10.602 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:10.602 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:10.610 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:10.610 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:12.523 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:12.534 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:13.361 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:13.372 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:14.544 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:14.553 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:15.954 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:15.966 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:16.250 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:16.266 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:18.272 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:18.280 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:18.537 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:18.541 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:23.286 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:23.294 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:24.937 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:24.945 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:25.019 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:25.025 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:25.028 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:25.033 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:26.238 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:26.238 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:26.247 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:26.247 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:28.047 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:28.053 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:28.084 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:28.094 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:33.128 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:33.137 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:33.381 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:33.391 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:36.872 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:36.881 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:37.262 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:37.271 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:41.510 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:41.522 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:32:41.867 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:32:41.875 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:33:44.639 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:33:44.639 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:33:44.646 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:33:44.646 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:33:50.953 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:33:50.960 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:33:51.058 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:33:51.067 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:35:58.375 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 12756 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 13:35:58.380 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 13:35:59.098 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 13:36:01.770 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 13:36:01.815 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:36:01.824 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 13:36:01.825 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 13:36:01.919 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3447 ms
+2026-06-19 13:36:04.077 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 13:36:05.356 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:36:05.637 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 13:36:05.660 [main] INFO  RootStart - Started RootStart in 8.378 seconds (process running for 9.242)
+2026-06-19 13:36:27.958 [http-nio-8081-exec-3] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 13:36:27.958 [http-nio-8081-exec-3] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 13:36:27.961 [http-nio-8081-exec-3] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-06-19 13:36:28.192 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:28.192 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:28.439 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 13:36:29.170 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7cf1a8e
+2026-06-19 13:36:29.173 [http-nio-8081-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 13:36:29.293 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:29.293 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:29.652 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:29.665 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:29.911 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:29.911 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:29.921 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:29.920 [http-nio-8081-exec-5] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:31.035 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:31.036 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:31.045 [http-nio-8081-exec-4] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:31.045 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:32.496 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:32.508 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:32.952 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:32.965 [http-nio-8081-exec-9] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:37.189 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:37.202 [http-nio-8081-exec-10] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:40.358 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:40.366 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:36:40.612 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:36:40.623 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:42:23.120 [main] INFO  RootStart - Starting RootStart using Java 24.0.1 with PID 14244 (D:\real_mall\backend\mall_web\target\mall_web-1.0-SNAPSHOT.jar started by 29901 in D:\real_mall)
+2026-06-19 13:42:23.125 [main] INFO  RootStart - No active profile set, falling back to 1 default profile: "default"
+2026-06-19 13:42:23.869 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-19 13:42:27.073 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-06-19 13:42:27.139 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:42:27.149 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-19 13:42:27.151 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-19 13:42:27.274 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 4045 ms
+2026-06-19 13:42:29.872 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name adminUserDetailsServiceImpl
+2026-06-19 13:42:31.764 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-06-19 13:42:32.164 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-06-19 13:42:32.196 [main] INFO  RootStart - Started RootStart in 10.369 seconds (process running for 11.262)
+2026-06-19 13:42:58.543 [http-nio-8081-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19 13:42:58.545 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-19 13:42:58.548 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-19 13:42:58.774 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:42:58.774 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:admin
+2026-06-19 13:42:58.964 [http-nio-8081-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-19 13:42:59.667 [http-nio-8081-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3756b191
+2026-06-19 13:42:59.670 [http-nio-8081-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-19 13:42:59.791 [http-nio-8081-exec-3] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:42:59.791 [http-nio-8081-exec-1] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:admin
+2026-06-19 13:43:21.118 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:43:21.124 [http-nio-8081-exec-2] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:43:35.006 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:43:35.016 [http-nio-8081-exec-8] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:43:52.740 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:43:52.748 [http-nio-8081-exec-6] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
+2026-06-19 13:44:07.376 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - checking username:josue
+2026-06-19 13:44:07.386 [http-nio-8081-exec-7] INFO  org.weicengbie.mall.JwtAuthenticationTokenFilter - authenticated user:josue
